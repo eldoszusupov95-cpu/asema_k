@@ -1,0 +1,33 @@
+.area {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: repeating-conic-gradient(#1a1a22 0% 25%, #16161d 0% 50%) 0 0 / 24px 24px;
+  overflow: auto;
+  position: relative;
+  min-height: 0;
+}
+
+.wrap {
+  position: relative;
+  box-shadow: 0 0 0 1px var(--border), 0 20px 60px rgba(0,0,0,.5);
+  flex-shrink: 0;
+}
+
+.main {
+  display: block;
+  cursor: crosshair;
+}
+
+.overlay {
+  position: absolute;
+  top: 0; left: 0;
+  cursor: crosshair;
+  z-index: 10;
+  pointer-events: all;
+}
+
+@media (max-width: 768px) {
+  .area { min-height: 55vh; }
+}
